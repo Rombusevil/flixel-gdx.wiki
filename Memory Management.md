@@ -1,6 +1,4 @@
 
-# Memory Management
-
 Flixel encourages recycling the sprites to avoid too much memory usage. If you don’t recycle them, each newly created object will consume more space in memory and you expect to have slowdowns after some amount of time and on mobile devices it will crash. Using the recycling technique will save you from null pointers and waiting for the system to garbage collect the things you don’t need.
 
 ## Object Pool and Recycling

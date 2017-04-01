@@ -1,6 +1,4 @@
 
-# Tilemap
-
 `FlxTilemap` is a traditional tilemap display and collision class. It takes a String of comma-separated numbers and then associates those values with tiles from the sheet you pass in. It also includes some handy static parsers that can convert arrays or PNG files into Strings that can be successfully loaded.
 
 ## Convert and Load file

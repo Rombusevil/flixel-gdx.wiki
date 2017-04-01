@@ -1,6 +1,4 @@
 
-# User Interface
-
 The classes for UI are just `FlxSprite`s that have had their scrolling set to 0, so they don’t move even though the camera moves. You can use the `FlxButton` and `FlxText` to create a quick interface. If you want other components, you can take a look in the `org.flixel.ui` folder.
 
 ![UI Diagram](http://yuml.me/3da04c9d)

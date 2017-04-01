@@ -1,6 +1,4 @@
 
-# Project Setup
-
 _Note - This guide assumes you already have Eclipse and the Android SDK installed and working on your computer. If not, follow this first: http://developer.android.com/sdk/index.html_
 
 ## Using the GUI

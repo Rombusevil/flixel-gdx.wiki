@@ -1,6 +1,4 @@
 
-# GWT Notes
-
 ## Reflection
 
 In order to use Reflection in GWT in you’ll need to use Reflection API from libgdx:

@@ -1,6 +1,4 @@
 
-# Flixel Structure
-
 The goal of this guide is to walk you through the process how flixel works. We look at the structure of flixel.
 
 ## FlxGame
@@ -21,7 +19,7 @@ One of the arguments that are required in the constructor of `FlxGame` is an `Fl
 
 ## Group
 
-`FlxGroup` is an organizational class that can update and render a bunch of `FlxBasic`. It includes handy utilities for accessing game object that are part of that group. Read "[Memory Management](https://github.com/flixel-gdx/flixel-gdx/wiki/Memory-Management#memory-management#)" about those utilities.
+`FlxGroup` is an organizational class that can update and render a bunch of `FlxBasic`. It includes handy utilities for accessing game object that are part of that group. Read "[Memory Management](https://github.com/Rombusevil/flixel-gdx/wiki/Memory-Management#memory-management#)" about those utilities.
 
 ![FlxBasic subclasses](http://yuml.me/1c3db538)
 

@@ -1,6 +1,4 @@
 
-# Camera
-
 In this guide you’ll learn how to use the camera system in flixel. The camera is used to display the game’s visuals. By default one camera is setup, that’s the same size as the game window. You can add more cameras to support split screen for example. The default camera can be access via `FlxG.camera` and `FlxG.cameras` for all cameras that are used.
 
 ## Bounds, Follow and Style

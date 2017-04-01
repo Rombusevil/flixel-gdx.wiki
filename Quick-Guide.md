@@ -1,6 +1,4 @@
 
-# Quick Guide
-
 ## Assets
 
 To make the assets available to the game, we have to put them in the Android project's assets folder. The desktop project has a link to that assets folder, so we only need to store the assets once.

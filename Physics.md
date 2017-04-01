@@ -1,6 +1,4 @@
 
-# Physics
-
 By default flixel uses the quadtree algorithm for collision detection. The performance is great and it is simple to use. If you need realistic physics Box2D might be more suitable. Box2D is included in the engine.
 
 ## Quadtree

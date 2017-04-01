@@ -1,6 +1,4 @@
 
-# Audio
-
 In this guide you learn how to use the Audio API. Flixel provides methods to playback small sound effects as well as stream larger music files directly disk.
 
 ## Audio Formats

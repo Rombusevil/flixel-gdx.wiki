@@ -1,6 +1,4 @@
 
-# Input, Event and Listener
-
 In this guide you’ll learn how to use the different inputs in flixel. Most of them are accessible via `FlxG` (the Global helper class).
 
 ## Mouse / Touchscreen

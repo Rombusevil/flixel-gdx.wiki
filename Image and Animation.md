@@ -1,6 +1,4 @@
 
-# Image and Animation
-
 Flixel allows you display objects on the stage or within display groups. These include images, text, animated sprites and more. In this guide you’ll learn how to display graphics and how to create animations.
 
 ## Images and shapes
@@ -55,7 +53,7 @@ text.setFormat("path/font.ttf");
 
 _Note: It is not recommended to use freetype in production because the generator affects the load time. Use distance field font if you are planning to use multiple fonts with different sizes._
 
-_Note 2: The Freetype font generator doesn’t work for HTML5, you need to create a Bitmapfont. See the [limitations](https://github.com/flixel-gdx/flixel-gdx/wiki/GWT-Notes#limitations).
+_Note 2: The Freetype font generator doesn’t work for HTML5, you need to create a Bitmapfont. See the [limitations](https://github.com/Rombusevil/flixel-gdx/wiki/GWT-Notes#limitations).
 
 ### Traditional Bitmap Font
 
@@ -241,7 +239,7 @@ _Note 1: When you add your own blend mode, be sure the following uniforms are wr
 -	`u_texture`
 -	`u_texture1`
 
-_Note 2: You need to turn on OpenGL ES 2.0 support or you’ll get error. [Click here for how to](https://github.com/flixel-gdx/flixel-gdx/wiki/OpenGL-ES-2.0)._
+_Note 2: You need to turn on OpenGL ES 2.0 support or you’ll get error. [Click here for how to](https://github.com/Rombusevil/flixel-gdx/wiki/OpenGL-ES-2.0)._
 
 _Note 3: Android minimal requirement is 2.2_
 
